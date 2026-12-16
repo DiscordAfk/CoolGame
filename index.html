@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Крутая игра • Математика для младших школьников</title>
+<link rel="icon" href="star.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body>
+<header id="home"><nav><a href="#home" class="logo"><img src="star.svg" alt="">Крутая игра</a>
+<div><a href="#home">Главная</a><a href="#about">Об игре</a><a href="#gallery">Галерея</a><a href="#contact">Контакты</a></div></nav>
+<section class="hero pair"><div>
+<b>МАТЕМАТИКА ДЛЯ 1–4 КЛАССОВ</b>
+<h1>Крутая <em>игра</em></h1>
+<p>Выбери действие и реши пять примеров подряд. Сможешь собрать все три звезды без единой ошибки?</p>
+<button id="play">▶　Сыграть раунд</button> <a class="more" href="#gallery">Скриншоты ↓</a>
+</div>
+<figure><img src="images/1.webp" alt="Главное меню игры на фоне школьной доски"><figcaption>Главное меню <span>★ ★ ★</span></figcaption></figure>
+</section></header>
+<main>
+<section id="about" class="pair"><div><b>ОБ ИГРЕ</b><h2>Пять примеров<br>до победы</h2>
+<p>Я придумал «Крутую игру» в школе. Мне хотелось, чтобы младшие ребята могли потренироваться перед уроком математики и сразу увидеть результат.</p>
+<p>Игру я собрал в Unity. Код помог написать ИИ, а для оформления я подобрал готовую 2D-графику в интернете. На сайте можно сыграть в отдельную браузерную версию раунда.</p></div>
+<div class="rules"><strong>+　−　×　÷</strong><h3>Как играть?</h3>
+<p>Выбери сложение, вычитание, умножение или деление. Введи ответ и нажми «Проверить».</p>
+<p>Чем больше верных ответов, тем больше звёзд. Первая ошибка завершает раунд. Попробуй ещё раз или выбери другое действие.</p></div></section>
+<div class="mint"><section id="gallery"><b>ГАЛЕРЕЯ</b><h2>Кадры из игры</h2><div id="grid"></div></section></div>
+<section id="contact" class="pair"><div><b>КОНТАКТЫ</b><h2>Есть идея для игры?</h2>
+<p>Расскажи, какие задания стоит добавить или что оказалось слишком сложным.</p>
+<p id="notice">Телефон и почта приведены для примера. Для связи используй Telegram.</p>
+<a href="tel:+10000000000">+1 000 000-00-00</a><br><a href="mailto:demo@example.com">demo@example.com</a>
+</div>
+<form id="feedback"><label>Имя<input name="author" required maxlength="60"></label>
+<label>Email<input name="email" type="email" required maxlength="120"></label>
+<label>Сообщение<textarea name="message" rows="3" required maxlength="700"></textarea></label>
+<button>Подготовить сообщение</button><small id="hint" role="status">Отправка вручную через Telegram. Если ты школьник, попроси взрослого написать за тебя.</small>
+<div id="draft" hidden><textarea readonly aria-label="Текст для копирования"></textarea><button type="button" id="copy">Скопировать</button> <a href="https://t.me/KalandraMir" target="_blank" rel="noopener">Открыть Telegram ↗</a></div></form></section>
+</main>
+<footer><section>© 2026 Крутая игра
+<a href="https://github.com/DiscordAfk"><svg viewBox="0 0 24 24"><path d="M12 1a11 11 0 0 0-3.5 21.4v-3c-3 .7-3-1.3-4.4-2.5 2-.5 2 2.5 4.5 1.2l.7-1.4C4 16 3 11 5.6 8.3L5.5 5l3.6 1.3a11 11 0 0 1 5.8 0L18.5 5l-.1 3.3C21 11 20 16 15 16.7l.5 2v3.7A11 11 0 0 0 12 1"/></svg>GitHub</a>
+<a href="https://t.me/KalandraMir"><svg viewBox="0 0 24 24"><path d="M1 11 23 2 19 22 11 16 7 20 7 14 19 6 6 13Z"/></svg>Telegram</a></section></footer>
+<dialog id="popup" aria-label="Просмотр"><button id="close" aria-label="Закрыть">×</button><div id="content"></div></dialog>
+</body></html>
