@@ -113,3 +113,4 @@ progress{width:100%;accent-color:#287361}
     font-size: 20px;
     margin-top: 8px;
 }
+.degree{font-size:16px;color:#c5e9db}.hero{padding:55px 0}.bio{display:grid;grid-template-columns:1fr 1fr;gap:5%}#about{border-bottom:1px solid #103e3640} @media(max-width:760px){.bio{display:block}.hero{padding:35px 0}nav div{flex-wrap:wrap}}
